@@ -1,52 +1,55 @@
-
 # EnergyDex
 
-A social platform for energy drink enthusiasts and collectors.
+**Collect. Discover. Connect.**
 
-EnergyDex brings together digital collecting, social interaction, brand events and private caffeine tracking within a single application.
+![Status](https://img.shields.io/badge/Status-In%20Development-8B5CF6)
+![Platform](https://img.shields.io/badge/Platform-PWA-8B5CF6)
+![Source Code](https://img.shields.io/badge/Source%20Code-Private-181818)
 
-## Development status
+---
 
-The project is currently in active development as a local prototype.
+## About EnergyDex
 
-| Metric | Current status |
-| --- | --- |
-| Catalogue | 180 drink editions |
-| Languages | English and Spanish |
-| Automated tests | 71 passing in the latest development checks |
-| Platform | Progressive Web App |
-| Source code | Private |
+EnergyDex is an independent digital platform designed for energy drink enthusiasts and collectors.
 
-## Features
+The project brings together digital collecting, social interaction, product discovery, and responsible caffeine consumption tracking within a single ecosystem.
 
-- Digital drink catalogue and personal collections
-- Social profiles and community publications
-- Real-time private and group messaging
-- EnergyClips: short-form video content
-- Brand events and community meetings
-- EnergyTrack: private caffeine and consumption tracking
-- Administration and content moderation
+With a global vision, EnergyDex aims to transform the way enthusiasts discover, collect, and share their passion for energy drinks.
 
-## Technologies
+## Ecosystem
 
-| Component | Technology |
-| --- | --- |
-| Frontend | HTML, CSS, JavaScript |
-| Backend | Node.js |
-| Database | SQLite |
-| Version control | Git and GitHub |
-| Application | Progressive Web App |
+- **Collection:** A digital beverage catalog and personal collections.
+- **Community:** A space to connect and share experiences.
+- **EnergyClips:** Short-form video content.
+- **Events:** Discover experiences and community gatherings.
+- **EnergyTrack:** Private caffeine consumption tracking.
+- **Gamification:** An interactive and engaging collecting experience.
 
-## Roadmap
+## Technology
 
-- User interface refinement
-- Security and performance improvements
-- Custom image recognition model
-- Private beta testing
-- Public release
+EnergyDex is built on a technological architecture focused on security, privacy, performance, and scalability.
 
-## About the project
+![JavaScript](https://img.shields.io/badge/JavaScript-181818?logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-181818?logo=nodedotjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?logo=postgresql)
+![HTML5](https://img.shields.io/badge/HTML5-181818?logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-181818?logo=css3)
+![Git](https://img.shields.io/badge/Git-181818?logo=git)
 
-EnergyDex is an independent personal project developed by [Adrián Pópulo Quiroga](https://github.com/AdriPopulo).
+## Innovation
 
-This repository documents its development and progress. The application's source code remains private.
+EnergyDex is committed to technological innovation and artificial intelligence research applied to visual product recognition.
+
+## Project Status
+
+EnergyDex is currently under active development.
+
+This repository serves as the official public showcase for EnergyDex. The application's source code, internal documentation, and proprietary technologies remain private.
+
+## Founder & Developer
+
+**[Adrián Pópulo Quiroga](https://github.com/AdriPopulo)**
+
+---
+
+© 2026 EnergyDex. All rights reserved.
