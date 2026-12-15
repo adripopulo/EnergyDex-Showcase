@@ -63,9 +63,14 @@ This repository serves as the official public showcase of EnergyDex. The applica
 
 ## Official Links
 
-- **Website:** [energydex.es](https://energydex.es)
-- **GitHub:** [EnergyDex Showcase](https://github.com/AdriPopulo/EnergyDex-Showcase)
-- **Contact:** [energydexapp@gmail.com](mailto:energydexapp@gmail.com)
+[![Website](https://img.shields.io/badge/Website-energydex.es-8B5CF6?logo=googlechrome&logoColor=white)](https://energydex.es)
+[![Instagram](https://img.shields.io/badge/Instagram-@energydexx-181818?logo=instagram&logoColor=white)](https://www.instagram.com/energydexx/)
+[![TikTok](https://img.shields.io/badge/TikTok-@energydex-181818?logo=tiktok&logoColor=white)](https://www.tiktok.com/@energydex)
+[![GitHub](https://img.shields.io/badge/GitHub-EnergyDex-181818?logo=github&logoColor=white)](https://github.com/AdriPopulo/EnergyDex-Showcase)
+[![Contact](https://img.shields.io/badge/Contact-Email-181818?logo=gmail&logoColor=white)](mailto:energydexapp@gmail.com)
+
+---
+
 
 ---
 
